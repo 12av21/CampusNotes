@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusNotes - Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Left Navigation -->
+    <nav class="sidebar">
+        <div class="logo">CampusNotes</div>
+        <ul>
+            <li><a href="home.html">Home Feed</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="notes-upload.html">Upload Notes</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+        </ul>
+    </nav>
+
+    <main class="feed-container">
+        <header class="feed-header">
+            <h2>Edit Profile</h2>
+        </header>
+        
+        <div class="form-card">
+            <form id="edit-profile-form">
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 8px; font-weight: bold;">Display Name</label>
+                    <input type="text" id="profile-name-input" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 8px; font-weight: bold;">Bio</label>
+                    <textarea id="profile-bio-input" class="form-control" placeholder="Tell us about yourself..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 8px; font-weight: bold;">Course / Major</label>
+                    <input type="text" id="profile-course-input" class="form-control">
+                </div>
+                <button type="submit" id="save-profile-btn" class="btn" style="width: 100%;">Save Changes</button>
+            </form>
+        </div>
+    </main>
+
+    <script type="module" src="settings.js"></script>
+</body>
+</html>

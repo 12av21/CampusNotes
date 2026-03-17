@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusNotes - Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Left Navigation -->
+    <nav class="sidebar">
+        <div class="logo">CampusNotes</div>
+        <ul>
+            <li><a href="home.html">Home Feed</a></li>
+            <li><a href="search.html" class="active">Search</a></li>
+            <li><a href="notes-upload.html">Upload Notes</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+        </ul>
+    </nav>
+
+    <main class="feed-container">
+        <header class="feed-header">
+            <h2>Search Notes</h2>
+            <div class="form-group" style="display: flex; gap: 10px;">
+                <input type="text" id="search-input" class="form-control" placeholder="Search by title, subject or course...">
+                <button id="search-btn" class="btn">Search</button>
+            </div>
+        </header>
+        
+        <div id="search-results">
+            <!-- Results inject here -->
+            <p>Enter a subject or course to find study materials.</p>
+        </div>
+    </main>
+
+    <script type="module" src="search.js"></script>
+</body>
+</html>

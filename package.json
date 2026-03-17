@@ -1,0 +1,61 @@
+{
+  "name": "campusnotes",
+  "version": "1.0.0",
+  "description": "A complete student notes sharing social platform with real-time features",
+  "main": "dist/public/campusnotes-complete.html",
+  "scripts": {
+    "start": "firebase serve --only hosting",
+    "dev": "firebase serve --only hosting",
+    "build": "node scripts/build.js",
+    "clean": "node scripts/clean.js",
+    "clean:all": "node scripts/clean.js --node-modules",
+    "deploy": "node scripts/deploy.js",
+    "deploy:firebase": "firebase deploy",
+    "deploy:preview": "firebase hosting:channel:deploy preview",
+    "test": "echo 'Tests coming soon!'",
+    "lint": "echo 'Linting coming soon!'",
+    "setup": "npm install && firebase login",
+    "init": "firebase init hosting"
+  },
+  "keywords": [
+    "education",
+    "notes-sharing",
+    "social-platform",
+    "students",
+    "firebase",
+    "web-app",
+    "real-time",
+    "mobile-responsive",
+    "admin-panel"
+  ],
+  "author": "CampusNotes Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/campusnotes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/campusnotes/issues"
+  },
+  "homepage": "https://campusnotes-10e53.web.app",
+  "devDependencies": {
+    "firebase-tools": "^12.9.1",
+    "fs-extra": "^11.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "features": [
+    "🔐 Authentication System",
+    "👥 User Profiles & Social Network",
+    "📚 Notes Sharing (PDF, Image, Text)",
+    "💬 Social Posts & Interactions",
+    "🔍 Search & Discovery",
+    "🔔 Real-time Notifications",
+    "👨‍💼 Admin Panel",
+    "📱 Mobile Responsive",
+    "🌙 Dark Mode",
+    "🔒 Security & Privacy"
+  ]
+}

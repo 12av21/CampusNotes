@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusNotes - Upload Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Left Navigation -->
+    <nav class="sidebar">
+        <div class="logo">CampusNotes</div>
+        <ul>
+            <li><a href="home.html">Home Feed</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="notes-upload.html" class="active">Upload Notes</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Upload Area -->
+    <main class="feed-container">
+        <header class="feed-header">
+            <h2>Share Study Material</h2>
+        </header>
+        
+        <div class="form-card">
+            <form id="upload-note-form">
+                <div class="form-group">
+                    <input type="text" id="note-title" class="form-control" placeholder="Note Title (e.g. Chapter 4 Calculus)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="note-course" class="form-control" placeholder="Course Name (e.g. BS Computer Science)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="note-subject" class="form-control" placeholder="Subject (e.g. Mathematics)" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="note-description" class="form-control" placeholder="Brief description of the notes..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label style="display: block; margin-bottom: 8px; font-weight: bold;">Attach File (PDF or Image)</label>
+                    <input type="file" id="note-file" class="form-control" accept=".pdf, image/*" required>
+                </div>
+                <button type="submit" id="submit-btn" class="btn" style="width: 100%;">Upload Note</button>
+            </form>
+        </div>
+    </main>
+
+    <script type="module" src="assets/js/notes.js"></script>
+</body>
+</html>
